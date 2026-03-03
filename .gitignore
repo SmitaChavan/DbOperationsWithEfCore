@@ -1,1 +1,8 @@
 .vs/
+node_modules/
+dist/
+build/
+bin/
+[Dd]ebug/
+[Rr]elease/
+[Oo]bj/

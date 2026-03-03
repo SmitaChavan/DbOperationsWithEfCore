@@ -1,4 +1,7 @@
 
+using EFCoreApp.Data;
+using Microsoft.EntityFrameworkCore;
+
 namespace EFCoreApp
 {
     public class Program
@@ -12,6 +15,7 @@ namespace EFCoreApp
             builder.Services.AddControllers();
             // Learn more about configuring OpenAPI at https://aka.ms/aspnet/openapi
             builder.Services.AddOpenApi();
+            builder.Services.AddDbContext<AppDbContext>(options => options.UseSqlServer(builder.Configuration.GetConnectionString("AppDb")));
 
             var app = builder.Build();
 
